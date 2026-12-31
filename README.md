@@ -1,8 +1,10 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,100:A855F7&height=220&section=header&text=Belajar%20OpenCV&fontSize=55&fontColor=ffffff&animation=fadeIn&desc=Computer%20Vision%20dengan%20Python&descSize=18&descAlignY=60" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,100:A855F7&height=220&section=header&text=Belajar%20OpenCV&fontSize=55&fontColor=ffffff&animation=fadeIn&desc=Computer%20Vision%20dengan%20Python&descSize=18&fontAlignY=35&descAlignY=58" width="100%" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=A855F7&center=true&vCenter=true&width=600&lines=Dari+baca+gambar...;...sampai+deteksi+wajah+%F0%9F%91%80;...dan+klasifikasi+gambar+%F0%9F%A4%96" />
+
+<br/><br/>
 
 <img src="https://img.shields.io/badge/Python-7C3AED?style=for-the-badge&logo=python&logoColor=white" />
 <img src="https://img.shields.io/badge/OpenCV-7C3AED?style=for-the-badge&logo=opencv&logoColor=white" />
@@ -17,7 +19,7 @@
 <table>
 <tr><th width="50%">🖊️ Deteksi Tepi</th><th width="50%">🐦 Deteksi Kontur</th></tr>
 <tr><td><img src="dokumentasi/09_edge.png" width="100%" /></td><td><img src="dokumentasi/11_contour.png" width="100%" /></td></tr>
-<tr><th>🎯 Deteksi Warna</th><th>🕶️ Face Anonymizer</th></tr>
+<tr><th width="50%">🎯 Deteksi Warna</th><th width="50%">🕶️ Face Anonymizer</th></tr>
 <tr><td><img src="dokumentasi/13_deteksi_warna_wajah_blur.png" width="100%" /></td><td><img src="dokumentasi/15_face_blur.png" width="100%" /></td></tr>
 </table>
 
