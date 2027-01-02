@@ -58,6 +58,11 @@ flowchart LR
 
 **Akurasi: 74,7%** pada 3.394 data uji (4 emosi).
 
+<table>
+<tr><th width="50%">📍 Wajah Terdeteksi</th><th width="50%">📊 Hasil Evaluasi</th></tr>
+<tr><td><img src="dokumentasi/19_deteksi_wajah.png" width="100%" /></td><td><img src="dokumentasi/20_akurasi.png" width="100%" /></td></tr>
+</table>
+
 | Emosi | Precision | Recall | F1-score |
 |---|---|---|---|
 | 😠 angry | 0.61 | 0.59 | 0.60 |
